@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Find Store Near Me — X Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img class="logo-img" src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Logo_of_Infinix.png" alt="Infinix logo">
+      <div class="brand-text">X<span>Store</span></div>
+      <div class="demo-tag">Demo Site</div>
+    </div>
+    <nav class="top-nav">
+      <a href="index.html" class="store-finder">Back to Store</a>
+    </nav>
+  </header>
+
+  <main class="map-page">
+    <div class="map-card">
+      <h2 id="mapTitle">Find nearest XStore</h2>
+      <p id="mapHint">Tap <strong>Find nearest store</strong> to allow location and show the closest branch.</p>
+      <div id="nearestInfo" style="margin-top:10px"></div>
+      <div id="mapHolder" style="margin-top:12px"></div>
+      <div style="margin-top:12px">
+        <button id="tryFindBtn" class="where-btn">Find nearest store</button>
+        <button id="openMapsBtn" class="where-btn" style="display:none">Open directions in Google Maps</button>
+      </div>
+    </div>
+    <div class="map-card" id="otherStoresCard" style="display:none">
+      <h3>All XStore branches (demo)</h3>
+      <ul id="allStoresList"></ul>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 X Store — Demo</p>
+  </footer>
+
+  <script src="map.js"></script>
+</body>
+</html>
